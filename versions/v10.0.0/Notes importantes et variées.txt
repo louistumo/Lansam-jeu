@@ -1,0 +1,620 @@
+Tourelle à Double Canon : Alterne des tirs rapides sur deux axes simultanés pouvant bouger indépendamment.
+
+Canon Automatique : Un mécanisme rotatif qui accélère sa cadence au fil des tirs consécutifs.
+
+Tourelle Tesla : Libère des éclairs électriques qui peuvent passer d'un ennemi à l'autre et faire une chaine si ils sont assez proches.
+
+Canon à Faisceau Focalisé : Gagne en puissance de feu plus il reste fixé sur la même cible.
+
+Annihilateur Photonique : Une arme expérimentale surpuissante au coût de construction très élevé.
+
+Tourelle Électrique Statique : Crée une zone de choc au sol pour zapper les marcheurs.
+
+Canon à Azote Liquide : Ralentis un ennemi à chaque projectile et le tue au bout de plusieurs projectiles.
+
+Tourelle Harpon : Accroche un ennemi et le ramène vers ses spikes puis le renvoie au loin.
+
+Tourelle à Impulsion Gravitationnelle : Attire plusieurs ennemis en un seul point central.
+
+Tourelle IA Adaptative : Modifie automatiquement son type de tir selon la composition de la vague ennemie.
+
+Tourelle Suprême "Lansam" : L'arme ultime du jeu, combinant laser, roquettes et multi-cibles.
+
+
+
+
+config: Modification des notes
+
+
+
+
+Acier
+Minerai de diamant
+Silex
+Bronze
+Obsidienne
+Minerai acide
+Minerai de quartz
+Charbon de bois
+Kératine
+Minerai d'uranium
+Gemme rouge
+Gemme jaune
+Gemme orange
+
+
+
+
+Plugins de Visual Studio Code :
+
+- P5.JS Sketch explorer
+- Color conversion
+
+
+
+
+Extensions utiles à télécharger (VS CODE) :
+
+Live Server
+Live Preview
+p5.vscode
+Color Highlight
+GitLens
+Live Share
+Error Lens
+Prettier - Code formatter
+Better Comments
+Todo Tree
+Path IntelliSense
+Material Icon Theme
+JavaScript (ES6) code snippets
+Image preview
+Luna Paint â€” Image Editor
+Audio Preview
+Console Ninja
+Turbo Console Log 
+Quokka.js
+SVG
+Import Cost
+JSON Crack
+Git Graph
+Git History
+GitHub Pull Requests
+Local History : sauvegarde automatiquement une copie locale à chaque enregistrement de fichier, offrant un filet de sécurité supplémentaire en plus de Git.
+Code Spell Checker : vérifie l'orthographe dans tes commentaires, textes affichés à l'écran et noms de variables (compatible avec un dictionnaire français).
+French Language Pack for Visual Studio Code : traduit l'intégralité des menus, paramètres et messages de VS Code en français.
+Indent-Rainbow : colorise chaque niveau d'indentation avec une teinte pastel différente pour repérer d'un coup d'œil les blocs if et boucles imbriqués.
+Rainbow Brackets : attribue des couleurs distinctes aux paires de parenthèses, crochets et accolades pour éviter les oublis de fermeture.
+Bookmarks : permet de placer des marque-pages sur des lignes importantes de tes scripts pour naviguer instantanément de l'une à l'autre.
+Partial Diff : compare deux sélections de texte ou deux blocs de code différents (même au sein d'un même fichier) pour repérer leurs écarts.
+CodeMetrics : calcule et affiche au-dessus de chaque fonction un indice de complexité pour repérer les fonctions trop longues à découper.
+Trailing Spaces : surligne les espaces inutiles laissés en fin de ligne et permet de les nettoyer en un clic.
+change-case : convertit rapidement un nom de variable entre différents formats (camelCase, snake_case, PascalCase, MAJUSCULES).
+Multiple cursor case preserve : conserve la casse (majuscules/minuscules) lors d'un renommage simultané avec plusieurs curseurs.
+CodeSnap : génère des captures d'écran propres de morceaux de code avec coloration syntaxique pour les partager facilement sur Discord ou ailleurs.
+Polacode : crée des images esthétiques de tes extraits de code dans un cadre de style Polaroid.
+Peacock : change la couleur de la bordure de ta fenêtre VS Code, pratique pour distinguer deux projets ouverts simultanément.
+Project Manager : permet d'enregistrer tes différents projets et de basculer de l'un à l'autre en un clic depuis une barre latérale dédiée.
+WakaTime : mesure automatiquement le temps passé à coder sur chaque projet, fichier et langage avec des statistiques détaillées.
+GitHub Copilot : assistant d'autocomplétion par intelligence artificielle qui suggère la suite de tes lignes ou fonctions pendant que tu tapes.
+Mintlify Doc Writer : génère automatiquement des blocs de commentaires structurés au-dessus de tes fonctions et classes.
+Draw.io Integration : permet de créer et modifier des schémas, organigrammes ou architectures de jeu (.drawio) directement dans VS Code.
+Markdown All in One : facilite l'écriture et la prévisualisation des fichiers README.md (raccourcis de mise en forme, table des matières automatique).
+Markdown Preview Enhanced : ajoute une prévisualisation avancée des documents Markdown avec support des diagrammes et formules mathématiques.
+Thunder Client : client léger intégré permettant de tester des requêtes HTTP et des API web sans quitter l'éditeur.
+Regex Previewer : teste et visualise en direct les correspondances de tes expressions régulières sur un texte d'exemple.
+vscode-pdf : permet d'ouvrir et de lire des fichiers .pdf (documentations, cahier des charges) directement dans un onglet VS Code.
+vscode-icons : autre pack d'icônes très complet pour identifier visuellement chaque dossier et format de fichier dans l'explorateur.
+One Dark Pro : thème sombre très populaire offrant un contraste doux et très lisible pour les longues sessions de programmation.
+Dracula Official : thème sombre aux couleurs vives et bien distinctes entre mots-clés, variables et chaînes de caractères.
+GitHub Theme : reproduit fidèlement les thèmes clairs et sombres officiels de GitHub dans ton éditeur.
+Tokyo Night : thème sombre moderne inspiré des lumières nocturnes de Tokyo, conçu pour réduire la fatigue visuelle.
+Catppuccin for VSCode : collection de quatre thèmes pastel apaisants (du clair au très sombre) très appréciés des développeurs.
+
+
+
+
+1. Économie, pièces et minerais
+
+
+get/coins/[MONTANT] — Ajoute un montant précis de pièces (coins) au joueur.
+
+set/coins/[MONTANT] — Définit le solde exact de pièces (coins).
+
+richMode — Donne instantanément 999 999 pièces (coins) et 99 999 minerais.
+
+brokeMode — Remet les pièces (coins), l'acier et le diamant à 0.
+
+get/ore/[RESSOURCE]/[NOMBRE] — Ajoute une quantité d'une ressource au stock (mineraisJoueur).
+
+spawn/ore/[RESSOURCE]/[NOMBRE (par défaut 1, si la commande saisie est seulement spawn/ore/[RESSOURCE])] — Fait apparaître un nombre de ressources ramassable sur le terrain (mineraiGestion).
+
+collect/allOres — Ramasse automatiquement tous les minerais présents au sol.
+
+toggle/freeShop/[TYPE : soit turrets, soit abilities, soit all] — Rend toutes les tourelles ou toutes les capacités ou toutes les tourelles et capacités (selon la valeur de TYPE) gratuites dans le magasin.
+
+
+2. Muraille, habitants et survie
+
+
+set/wall/hp/[MONTANT (par défaut restaure la vie du mur au maximum si "full" est saisi au lieu d'un chiffre)] — Restaure la vie du mur (vieMur) à son maximum (vieMurMax) ou définit directement la valeur actuelle de vieMur (en fonction de la valeur de MONTANT).
+
+heal/wall/hp/[MONTANT] — Ajoute un nombre précis d'habitants au mur.
+
+damage/wall/[MONTANT] — Retire un nombre précis d'habitants au mur (vieMur).
+
+set/wall/maxHp/[MONTANT] — Modifie la capacité maximale d'habitants (vieMurMax).
+
+godMode — Rend la muraille invincible (vieMur ne descend jamais en dessous de 1 [sauf lors de la saisie d'une commande comme dégats de mur ou losingStreak).
+
+set/wall/oneHit — Met la vie du mur à 1 habitant pour tester la survie critique.
+
+set/wall/overheal — Double temporairement les points de vie du mur au-delà de vieMurMax.
+
+toggle/wall/regen — Active ou désactive une régénération automatique des habitants entre chaque vague.
+
+set/wall/shield/[SECONDES] — Rend le mur invulnérable pendant un nombre de secondes donné (ou permanément si la valeur de SECONDES est infiniteTime).
+
+
+3. Gestion des vagues et du rythme
+
+
+wave/start — Lance immédiatement la vague en cours (v.pause = false).
+
+wave/pause — Met la vague en pause (v.pause = true).
+
+wave/restart — Recommence la vague actuelle depuis le début (v.restart = true).
+
+wave/clear — Élimine tous les ennemis actifs et restants de la vague (v.tabEnnemi, v.ennemisRestants).
+
+wave/instantSpawn — Fait apparaître d'un seul coup tous les ennemis restants de la vague (v.ennemisRestants).
+
+set/wave/delay/[FRAMES] — Modifie les délais d'apparition (delaiMin et delaiMax) de la vague.
+
+toggle/wave/infiniteSurvive — Active un mode survie infini après la 8e vague durant lequel tous les types d'ennemis apparaissent sans arrêt et avec un système de pause/play avec le bouton, pour pouvoir, durant les pauses, acheter des tourelles et des capacités (CONFIG_VAGUES).
+
+wave/double — Double le nombre d'ennemis restants dans la vague en cours (v.ennemisRestants).
+
+gameSpeed/[MULTIPLICATEUR] — Accélère ou ralentit la vitesse globale de la partie (ex. 0.5, 2, 5)(0 est une vitesse complètement nulle et 1 est la vitesse normale).
+
+toggle/time/freezeEnemies — Fige tous les ennemis et projectiles sur place tout en laissant le joueur agir.
+
+
+4. Ennemis, tombes et altérations d'état
+
+
+spawn/enemy/[NOM-ENNEMI]/[NOMBRE] — Fait apparaître un nombre précis d'ennemis (chauve-souris, loup-garou, zombie ou momie).
+
+spawn/boss/[NOM-BOSS] — Fait apparaître un boss.
+
+kill/enemies/all — Tue tous les ennemis présents à l'écran et attribue leurs pièces.
+
+kill/enemies/[TYPE] — Élimine uniquement les ennemis d'un type donné (zombie, momie, etc.).
+
+apply/effectOnEnnemies/[NOM-EFFET]/all — Applique un effet (folie, enflammement...) à tous les ennemis sur le terrain.
+
+madness/cureAll — Retire l'état de folie (estFou = false) à tous les ennemis.   enemies/speed/[MULTIPLICATEUR] — Multiplie ou divise la vitesse de déplacement de tous les ennemis.enemies/hp/[MULTIPLICATEUR] — Multiplie ou divise les points de vie de tous les ennemis actifs.tombs/clear — Supprime immédiatement toutes les tombes (v.tabTombes) du terrain.   tombs/duration/[FRAMES] — Modifie la durée d'affichage des tombes au sol (180 frames par défaut).   5. Tourelles et emplacements du murget/tower/[NOMBRE]/[NOM_TOURELLE] — Place automatiquement un nombre donné de tourelles dans les cases libres.   spawn/tower/slot/[1-8]/[NOM_TOURELLE] — Place une tourelle précise sur un emplacement numéroté de 1 à 8.   remove/tower/slot/[1-8] — Supprime la tourelle du slot 1 à 8 et libère la case (tabPosYDispo).   remove/towers/all — Retire toutes les tourelles posées (tabTourelles) et réinitialise les 8 cases.   towers/randomFill — Remplit tous les emplacements libres (tabPosYDispo) avec des tourelles aléatoires.   towers/randomReplaceAll — Remplace les 8 emplacements par un mélange aléatoire des 8 types de tourelles.   towers/damage/[MULTIPLICATEUR] — Multiplie les dégâts de toutes les tourelles posées (tabTourelles).   towers/firerate/[MULTIPLICATEUR] — Réduit le temps de rechargement de toutes les tourelles.towers/overdrive — Supprime temporairement tout délai de tir sur les tourelles automatiques.towers/resetStats — Rétablit les dégâts et cadences de tir d'origine de toutes les tourelles.6. Canon du joueur et projectilesplayer/damage/[VALEUR] — Définit les dégâts de base du canon du joueur.   player/firerate/[FRAMES] — Modifie le cooldown de tir du joueur (chrono7, 30 frames par défaut).   player/rapidFire/toggle — Supprime le délai entre deux tirs manuels du joueur.   player/autoFire/toggle — Active le tir automatique du canon du joueur en suivant le curseur.player/cannonSize/[TAILLE] — Modifie le diamètre du canon du joueur (taille, 50 par défaut).   projectiles/clear — Efface tous les projectiles (tabProjectile) actuellement à l'écran.   projectiles/piercing/toggle — Rend tous les projectiles du joueur perforants (comme le type 5).   projectiles/speed/[MULTIPLICATEUR] — Accélère ou ralentit la vitesse des projectiles.projectiles/size/[MULTIPLICATEUR] — Agrandit ou réduit la taille et la zone de collision des projectiles.player/tripleShot/toggle — Fait tirer 3 projectiles en éventail à chaque tir du joueur.7. Capacités et améliorationsget/ability/one/[NOM_CAPACITE] — Ajoute ou améliore d'un niveau une capacité sur le joueur ou une tourelle ciblée.   get/ability/player/[NOM_CAPACITE] — Applique une capacité au niveau maximum uniquement sur le canon du joueur.   get/ability/slot/[1-8]/[NOM_CAPACITE] — Applique une capacité au niveau maximum sur la tourelle du slot 1 à 8.   ability/maxAll — Passe au niveau maximum toutes les capacités sur le joueur et toutes les tourelles.   ability/remove/player — Retire toutes les capacités équipées sur le canon du joueur (capaciteJoueur).   ability/remove/slot/[1-8] — Retire toutes les capacités de la tourelle située sur le slot 1 à 8.   ability/remove/all — Réinitialise les capacités du joueur et de toutes les tourelles (tabCapacites).   ability/setLevel/[NOM_CAPACITE]/[NIVEAU] — Définit un niveau précis (ex. 1 à 5) sur le joueur.ability/madnessChance/[POURCENTAGE] — Force un pourcentage exact de chance de Folie sur le joueur.ability/list — Affiche dans la console du navigateur les capacités et niveaux actifs.8. Carte, décor et atmosphèremap/seed/[NUMERO] — Change la graine (seedTerrain) et régénère aussitôt le terrain.   map/randomSeed — Génère une nouvelle carte avec une graine aléatoire.   fog/toggle — Active ou désactive l'affichage de la brume (brume) sur le terrain.   fog/clear — Réinitialise et dissipe les nappes de brume (BrumeManager).   fog/density/[VALEUR] — Modifie l'opacité ou la densité de la brume.camera/shake/[DUREE]/[INTENSITE] — Déclenche un tremblement d'écran personnalisé (declencherShake).   camera/noShake/toggle — Désactive ou réactive tous les tremblements d'écran en combat.   timeOfDay/[jour|crepuscule|nuit] — Applique un éclairage d'ambiance différent sur le terrain.weather/embers/toggle — Fait tomber des braises et cendres d'Ombrane pendant la partie.   weather/goldDust/toggle — Fait flotter des particules dorées de victoire sur le champ de bataille.   9. Cinématiques, audio et fenêtres d'interfaceplay/intro — Relance la cinématique d'introduction depuis le début (introJeu).   skip/intro — Passe immédiatement l'introduction pour revenir en jeu (skipIntroEtMenu).   ending/victory/skipToBoard — Ouvre directement le Tableau d'Honneur de victoire sans la cinématique.   ending/defeat/skipToBoard — Ouvre directement le bilan final de défaite sans la cinématique.   ui/open/towers — Ouvre ou ferme le magasin des tourelles (feOuvrir(2)).   ui/open/abilities — Ouvre ou ferme le magasin des capacités (feOuvrir(4)).   ui/open/help — Ouvre ou ferme la fenêtre d'aide (feOuvrir(3)).   ui/hud/toggle — Masque ou affiche toute l'interface (ui.afficher()) pour les captures d'écran.   audio/mute/toggle — Coupe ou rétablit les sons et musiques du jeu (mySound).   audio/volume/[0-100] — Règle le volume sonore global en pourcentage (setVolume).   10. Débogage, performance et outils de testperformanceMode/[LOW|MIDDLE|HIGH] — Bascule entre les trois niveaux de qualité graphique (LOW, MIDDLE, HIGH).   debug/fps/toggle — Affiche un compteur d'images par seconde (FPS) en direct à l'écran.debug/hitboxes/toggle — Dessine les zones de collision exactes des ennemis, projectiles et slots.debug/enemyHp/toggle — Affiche les points de vie numériques au-dessus de chaque ennemi.debug/turretRanges/toggle — Affiche les lignes de visée et zones d'attaque des tourelles.debug/floatingNumbers/toggle — Active ou masque les textes flottants de dégâts (tabDegats) et de pièces (tabRewards).   debug/logState — Exporte dans la console du navigateur (console.log) l'état complet des variables du jeu.stressTest/enemies/[NOMBRE] — Fait apparaître une horde massive d'ennemis pour tester la fluidité.save/export — Copie l'état actuel de la partie (vague, pièces, minerais, tourelles) au format JSON.help/commands — Affiche la liste complète des commandes disponibles et leur syntaxe.      
+
+
+
+
+https://lp-magicmakers.fr/accueil/ressources-makers/menu-unity/
+
+
+
+
+
+Fix > 
+Remplacement > 
+UI > 
+Ajout > 
+Mise à jour > 
+22 : Mise à jour > Faire en sorte que les capacités d'une tourelle ou du joueur soient supprimables.
+23 : Mise à jour > Faire un système pour que certaines capacités ne supportent pas d'autres capacités et qu'on ne puisse donc pas les mettre ensemble sur la même tourelle ou sur le joueur.
+24 : Ajout > Ajouter un cycle Jour-Nuit smooth (la nuit passe deux fois plus vite que le jour).
+25 : Ajout > Durant la nuit, certains ennemis doivent être différents, avoir des stats différents. Comme, par exemple, durant la nuit, le loup garou aurait 1,5 fois plus de points de vie et fait plus de dégats. La chauve-souris serait également plus puissante et pourrait se transformer en vampire (évènement aléatoire et rare qui ne peut se produire que durant la nuit).
+26 : Mise à jour > Finaliser le script des vagues infinies.
+27 : BÊTA : Ajout > Intégrer les vagues infinies dans le jeu.
+28 : Mise à jour > Mettre le système des vagues infinies en BÊTA et intégrer la possibilité de choisir de faire ou de ne pas faire les vagues infinies générées.
+29 : Ajout > Faire un système pour avoir plusieurs niveaux pour certaines capacités.
+30 : Ajout > Ajouter un système de sauvegarde automatique sur le LocalStorage du navigateur.
+31 : Ajout > Ajouter un système d'importation automatique de la sauvegarde du LocalStorage du navigateur, tout de suite durant le chargement "Chargement de la sauvegarde", dans l'intro.
+32 : Ajout > Ajouter un système de sauvegarde dans un fichier JSON de sauvegarde.
+33 : Ajout > Ajouter un système d'importation de la sauvegarde d'un fichier JSON de sauvegarde.
+34 : BÊTA : Ajout > Ajouter un mode (local) de deux joueurs (jouant à deux sur le même appareil) avec : 1. Double contrôles (chaque contrôle de tir ou de bougeage est doublé pour être disponible pour un deuxième joueur) - 2. Double tourelle joueur (la tourelle joueur, déplaçable avec la souris, est doublée. Les deux tourelles joueur bougent indépendament et son reliées aux contrôles du joueur correspondant) - Difficulté du jeu multipliée par deux (pour que la difficulté totale pour deux joueurs ensemble soit la même que pour un joueur solo. Pour que ce ne soit pas plus facile pour les joueurs jouant à deux).
+35 : Ajout > Ajouter, dans le menu d'intro, les boutons pour choisir le nombre de joueurs (soit 1 joueur, soit 2 joueurs).
+36 : Ajout > Ajouter, dans le menu d'intro, un bouton pour ouvrir la fenêtre Aide.
+37 : Ajout > Ajouter, dans le menu d'intro, un bouton pour sauvegarder la partie dans un fichier JSON de sauvegarde.
+38 : Ajout > Ajouter, dans le menu d'intro, un bouton pour importer une sauvegarde depuis un fichier JSON de sauvegarde.
+39 : Ajout > Ajouter un bouton et une fenêtre : Réglages.
+40 : Ajout > Ajouter plusieurs réglages dans la fenêtre Réglages.
+41 : Ajout > Ajouter le bouton Réglages dans le menu d’intro.
+42 : Ajout > Ajouter des musiques et des effets sonores.
+43 : Ajout > Ajouter des animations de survol des boutons.
+44 : Ajout > Ajouter une animation d’entrée et de sortie pour le shop de tourelles.
+45 : Ajout > Ajouter des animations d’entrée pour toutes les fenêtres.
+46 : Ajout > Ajouter des animations de sortie pour toutes les fenêtres.
+47 : Ajout > Ajouter une animation d’augmentation progressive du compteur de pièces.
+48 : Ajout > Ajouter une animation de changement de la barre des habitants restants.
+49 : Ajout > Ajouter une animation de changement de la barre des ennemis restants.
+50 : Ajout > Ajouter une animation de changement de la barre de vie des ennemis.
+51 : Mise à jour > Mettre le menu d'intro AVANT l'intro.
+52 : Ajout > Ajouter un bouton et une fenêtre Crédits.
+53 : Mise à jour > Afficher les crédits dans l’intro.
+54 : Ajout > Ajouter un bouton Crédits dans le menu d'intro.
+55 : Ajout > Traduire le jeu en ANGLAIS.
+56 : Ajout > Traduire le jeu en ESPAGNOL.
+57 : Ajout > Ajouter un bouton de choix de langue dans le menu d'intro.
+58 : Ajout > Ajouter un réglage de langue dans les réglages.
+59 : Ajout > Traduire le jeu en CHINOIS.
+60 : Ajout > Traduire le jeu en ARABE.
+61 : Ajout > Traduire le jeu en ALLEMAND.
+62 : Ajout > Ajouter un mode Basses Performances.
+63 : Ajout > Ajouter un mode Performances Moyennes.
+64 : Ajout > Ajouter un mode Hautes Performances.
+65 : Ajout > Ajouter un bouton de choix de performances dans l'intro et dans les réglages.
+66 : Ajout > Ajouter un bouton et une fenêtre de logs de mises à jour.
+67 : Mise à jour > Mettre le système de logs de mise à jour dans la fenêtre des logs des mises à jour.
+68 : Ajout > Ajouter un bouton de logs de mises à jour dans le menu de l'intro.
+69 : Ajout > Ajouter un effet de destruction progressive du mur (fissures, effondrements, cassages...).
+70 : Ajout > Ajouter une animation de marche sur les chauve-souris.
+71 : Ajout > Ajouter une animation de marche sur les loups-garou.
+72 : Ajout > Ajouter une animation de marche sur les zombies.
+73 : Ajout > Ajouter une animation de marche sur les momies.
+74 : Ajout > Ajouter une animation de destruction du mur par les chauve-souris.
+75 : Ajout > Ajouter une animation de destruction du mur par les loups-garou.
+76 : Ajout > Ajouter une animation de destruction du mur par les zombies.
+77 : Ajout > Ajouter une animation de destruction du mur par les momies.
+U : Mise à jour > Améliorer le design du menu.
+U : Mise à jour > Améliorer le design de la fenêtre AIDE.
+U : Mise à jour > Améliorer le design de la fenêtre des RÉGLAGES.
+U : Mise à jour > Améliorer le design 
+U : Mise à jour > Améliorer le design du magasin de tourelles.
+U : Mise à jour > Améliorer le design du magasin de capacités.
+∞ : Ajout > Ajouter monstres.
+∞ : Ajout > Ajouter une animation de marche sur les autres monstres.
+∞ : Ajout > Ajouter une animation de destruction du mur par les autres monstres.
+
+
+
+
+
+
+
+
+
+Icône de la capacité : Folie
+Icône de la capacité : Explosion
+Icône de la capacité : Poison
+Icône du monstre (plusieurs frames pour faire une animation de marche) : Chauve-souris
+Icône du monstre (plusieurs frames pour faire une animation de marche) : Loup-garou
+Icône du monstre (plusieurs frames pour faire une animation de marche) : Zombie
+Icône du monstre (plusieurs frames pour faire une animation de marche) : Momie
+Icône de la tourelle : Tourelle lance-pierres (tourelle classique)
+Icône de la tourelle : Tourelle minigun
+Icône de la tourelle : Tourelle rotative
+Icône de la tourelle : Tourelle laser
+Icône de la tourelle : Tourelle sniper
+Icône de la tourelle : Générateur de pièges
+Icône de la tourelle : Tourelle bombardier
+Icône de la tourelle : Tourelle lance-flammes
+Icône de la ressource : Minerai d'acier
+Icône de la ressource : Minerai de diamant
+Icône de la ressource : Obsidienne
+Icône de ressources (icône pour représenter les ressources en général, pour l’onglet Minerais, qui liste tous les minerais du joueur)
+Icône de tourelles (icône pour représenter les tourelles en général, pour le magasin de tourelles)
+Icône de capacités (icône pour représenter les capacités en général, pour le magasin de capacités)
+Icône des coins
+Icône de PV
+Icône du curseur : Normal
+Icône du curseur : Survol de bouton
+Icône du curseur : Survol des stats d’un ennemi / d’une tourelle (l’icône doit être une sorte de loupe)
+Icône du curseur : Plaçage de tourelle / de capacité (l’icône doit être une clé à molette)
+Icône du curseur : Survol d’une ressource (l’icône doit être une main)
+Icône pour le nombre d’habitants restants
+Icône pour le nombre d’ennemis restants
+Faire une animation du monstre en train de donner des coup (pour lui appliquer l’animation lorsqu’il atteindra le mur) : Chauve-souris
+Faire une animation du monstre en train de donner des coup (pour lui appliquer l’animation lorsqu’il atteindra le mur) : Loup-garou
+Faire une animation du monstre en train de donner des coup (pour lui appliquer l’animation lorsqu’il atteindra le mur) : Zombie
+Faire une animation du monstre en train de donner des coup (pour lui appliquer l’animation lorsqu’il atteindra le mur) : Momie
+Faire plusieurs frames pour les étapes progressives de la destruction du mur
+Icône pour la fenêtre Aide
+Icône pour la fenêtre Journal des mises à jour
+Icône pour la fenêtre Crédits
+Icône pour la fenêtre Réglages
+Icône de victoire
+Icône de défaite
+
+
+
+
+
+
+
+
+
+
+Tourelles, grille de défense et améliorations :
+
+
+Système d'amélioration de tourelles (Niveaux 1 à 5) : permets de cliquer sur une tourelle déjà posée pour dépenser des coins ou des minerais afin d'augmenter ses dégâts, sa cadence ou sa portée.
+
+-- Remboursement partiel lors de la suppression : rends 50 % à 75 % des minerais (Acier et Diamant) investis lorsque le joueur confirme la suppression d'une tourelle sur le terrain. 
+
+Foreuse automatique de minerais : ajoute un bâtiment utilitaire qui collecte automatiquement les filons d'acier et de diamant apparaissant à proximité sans que le joueur ait à cliquer dessus. 
+
+-- Tourelle baliste perforante : intègre une 
+Tourelle nécromancienne exploitant les tombes : crée une tour magique qui absorbe les pierres tombales (imgTombe) laissées par les ennemis vaincus pour générer des projectiles spectraux gratuits. 
+
+-- Sélecteur de priorité de ciblage : ajoute un bouton dans l'infobulle de la Tourelle rotative (type 3) pour choisir entre cibler l'ennemi le plus proche du mur, le plus éloigné ou le plus résistant.
+
+Animation de recul et flash de bouche au tir : ajoute un léger mouvement de recul du canon et une étincelle visuelle à chaque projectile généré dans tourelles.js.
+
+Jauge de rechargement visible sous chaque tourelle : dessine une fine barre de progression sous les tourelles lentes comme le sniper (setCooldown = 2) pour visualiser le prochain tir.
+
+Pièges variés (glu, feu, pics d'acier) : décline les projectiles de type 5 en pièges ralentissants, pièges explosifs ou chausse-trapes à usage limité.
+
+Bruitages de tir et de pose dédiés par tourelle : utilise p5.sound.min.js pour jouer un son distinct pour le laser, le sniper, le lance-flammes et la construction d'une tour. 
+
+Raccourcis clavier 1 à 8 pour acheter et placer : associe les touches numériques aux 8 tourelles du catalogue pour les sélectionner sans ouvrir magasin.js.
+
+-- Bouclier local protecteur de tourelle : ajoute une amélioration protégeant une tourelle contre les futures attaques à distance ou capacités spéciales des ennemis. 
+
+-- Système de plans (Blueprints) déblocables : fais en sorte que les tourelles avancées (bombardier, lance-flammes, sniper) se débloquent progressivement au fil des vagues. 
+
+
+Ennemis, boss, tombes et IA :
+
+
+-- Compétence de bond du loup-garou : permets au loup-garou (type == 2) d'effectuer parfois un bond rapide vers l'avant pour franchir les pièges de type 5 sans les déclencher. 
+
+-- Aura de soin des momies : dote parfois la momie (type == 4) d'une aura de sable doré qui régénère lentement les points de vie des zombies marchant à proximité. 
+
+Vol en altitude des chauves-souris : rends les chauves-souris (type == 1) insensibles aux pièges posés au sol (type 5) afin de valoriser les tourelles rotatives et lasers. 
+
+-- Résurrection depuis les pierres tombales : transforme les tombes (imgTombe) en vraie mécanique en permettant parfois à une sorcière d'invoquer un squelette depuis une tombe.
+
+-- Ennemis attaquant les tourelles : introduis un ennemi qui peut attaquer et détruire les tourelles. 
+-- Voleur gobelin de minerais : fais apparaître occasionnellement un ennemi rapide qui court vers les filons d'acier et de diamant au sol pour les dérober avant le joueur. 
+
+-- Variantes Élites à modificateurs aléatoires : fais apparaître des monstres entourés d'un halo doré ou violet dotés d'un attribut spécial (Rapide, Ignifugé, Régénérant, Blindé). 
+
+Résistances et faiblesses élémentaires : rends les momies très vulnérables au feu du lance-flammes (tourelles.js), tandis que les loups-garous subissent des dégâts critiques du sniper. 
+
+Aperçu détaillé de la vague à venir : affiche pendant la pause (v.pause == true) les icônes et le nombre exact de chauves-souris, loups-garous, zombies et momies de la prochaine salve. 
+
+Effet visuel d'impact (Hit Flash) : fais un effet visuel d'impact sur l'ennemi pendant un temps à chaque fois qu'il subit des dégâts. 
+
+Animation de mort et particules de disparition : ajoute une animation de chute ou de dispersion de cendres avant que la pierre tombale imgTombe ne sorte de terre. 
+
+Barres de vie contextuelles plus lisibles : masque la barre de vie des ennemis indemnes et affiche un segment de bouclier bleu pour les créatures blindées.
+
+Hurlement d'alerte et sigil sur la rangée d'un ennemi dangereux : affiche un point d'exclamation rouge à gauche de la ligne lorsqu'une momie ou un boss s'apprête à entrer.
+
+Attaques répétées contre le rempart : au lieu de disparaître instantanément en touchant width - taille/2, fais en sorte que les ennemis frappent le mur toutes les 1,5 seconde tant qu'ils ne sont pas tués.
+
+Effets d'altération d'état cumulables : ajoute les états Gelé (ralenti), Étourdi (immobilisé 0,5 s), Brûlé (enflamme) et Empoisonné avec des icônes dédiées au-dessus de l'ennemi.
+
+-- Comportement d'esquive des chauves-souris : donne aux chauves-souris une oscillation sinusoïdale verticale légère qui les rend plus vivantes et difficiles à toucher au canon manuel.
+
+-- Cadavres inflammables au sol : permets aux flammes du lance-flammes d'embraser les tombes pour créer un petit mur de feu temporaire blessant les ennemis suivants. 
+
+-- Mutation aléatoire par vague : applique un modificateur global affiché en début de salve (ex. : « Pleine lune : Loups-garous +25 % vitesse », « Vent favorable : Projectiles +20 % vitesse »). 
+
+-- Bestiaire interactif consultable en jeu : ajoute un onglet dans aide.js ou menu.js répertoriant les PV, la vitesse, les dégâts au mur et les points faibles de chaque monstre découvert.
+
+Bruitages d'apparition et de défaite des monstres : joue un cri de chauve-souris, un hurlement de loup ou un grognement de zombie lors de leur arrivée ou de leur mort.
+
+Indicateur de dégâts totaux par vague : affiche un récapitulatif des ennemis éliminés par type à la fin de chaque manche.
+
+Ennemis tunneliers souterrains : ajoute une créature qui creuse sous la première moitié du terrain et émerge directement au milieu du champ de bataille. 
+
+
+Système de minage, minerais et économie :
+
+
+-- Mini-jeu d'extraction par clics multiples : transforme les minerais au sol en véritables rochers nécessitant 3 à 5 coups de pioche avec fissures progressives et particules d'éclats.
+
+-- Coup critique de minage au bon timing : affiche un point brillant sur le filon qui extrait le minerai instantanément et double la récolte si le joueur clique dessus.
+
+-- Pioches évolutives achetables en magasin : propose une pioche en acier, une pioche en diamant et une pioche runique permettant de briser les filons plus vite et d'obtenir plus de ressources. 
+
+-- Barre de durée de vie circulaire autour des minerais : affiche un petit arc discret autour de chaque minerai au sol pour indiquer combien de temps il reste avant sa disparition (tempsResteInit).
+
+Animation d'aspiration vers l'inventaire au ramassage : fais voler l'icône du minerai vers le compteur de ressources lorsqu'on clique dessus au lieu de le faire disparaître brutalement.
+
+Filons géants et météorites rares : fais tomber occasionnellement un gros gisement de diamant au milieu du terrain rapportant 5 unités d'un coup.
+
+-- Onglet d'améliorations permanentes de la base : crée un troisième onglet dans magasin.js pour augmenter vieMurMax, la cadence du canon du joueur ou la fréquence d'apparition des minerais. 
+
+-- Contrats et quêtes secondaires de vague : propose à chaque vague un défi optionnel (ex. : « Ramasser 3 aciers pendant la vague » ou « Ne perdre aucun point de vie sur le mur ») avec prime en diamants.
+
+-- Golems mineurs recrutables : permets d'acheter un petit automate en acier qui se déplace sur la carte pour collecter automatiquement les minerais pendant que tu tires au canon.
+
+Bruitages cristallins et métalliques au ramassage : joue un son de métal pour l'Acier et un tintement cristallin pour le Diamant lors de la collecte.   
+
+-- Bonus de vague parfaite (« Rempart intact ») : attribue +1 Diamant et +100 coins chaque fois qu'une vague est repoussée sans que vieMur perde un seul point.
+
+Bilan économique de fin de vague : affiche pendant 3 secondes le détail des pièces gagnées, minerais extraits et dépenses effectuées.
+
+
+Canon du joueur, pouvoirs actifs et projectiles :
+
+
+-- Système d'amélioration du canon principal du joueur : permets d'améliorer les dégâts (actuellement fixes à 10), la cadence (chrono7 = 30) et la taille des projectiles du canon sur le mur. 
+
+-- Tir chargé du canon en maintenant le clic ou Espace : permets de maintenir la touche pour charger un boulet géant perforant qui traverse plusieurs ennemis sur la ligne.
+
+Jauge de rechargement visible autour du canon : affiche un anneau de progression autour du canon du joueur sur le mur pour visualiser la fin du cooldown chrono7.
+
+-- Tir continu en maintenant le bouton gauche de la souris : autorise le joueur à maintenir le clic enfoncé pour tirer automatiquement dès que chrono7 atteint 30 frames.
+
+-- Sort actif : Pluie de flèches / Bombardement : ajoute une compétence spéciale déclenchable par touche qui frappe toute une zone verticale du terrain.
+
+Traînées de particules et effets de vol des projectiles : dessine un sillage lumineux derrière les tirs du sniper, des étincelles derrière les tirs rotatifs et de la fumée sur les projectiles classiques.
+
+-- Système de coups critiques : attribue aux projectiles une chance d'infliger des dégâts doublés avec un chiffre de dégâts plus grand et doré dans ui.js.
+
+Effets d'impact et étincelles à la collision : génère 5 à 8 petites particules colorées à l'endroit exact où un projectile touche un monstre.
+
+-- Surchauffe du canon avec tir rapide : remplace le cooldown fixe par un système permettant de tirer très vite par courtes rafales avant un refroidissement.
+
+-- Projectiles ennemis interceptables : permets aux tirs du canon du joueur de détruire en plein vol les projectiles lancés par les futurs ennemis à distance.
+
+-- Modes de tir sélectionnables pour le joueur : laisse basculer entre tir standard et tir rapide via la molette.
+
+Recul visuel du canon sur le mur : anime le cercle du canon du joueur à width - 100 lorsqu'il tire un projectile.
+
+-- Déviation et dégâts bonus à bout portant : double les dégâts du canon manuel lorsqu'il touche un ennemi arrivé très près du mur (x > width - 250).
+
+Bruitages d'impact différenciés : joue un son distinct selon que le projectile touche une chauve-souris, un zombie ou le bouclier d'un boss.
+
+Statistiques de précision du joueur : calcule le pourcentage de tirs réussis par le canon manuel pour l'afficher sur l'écran de victoire.
+
+-- Terrain, météo, biomes et événements de carte
+Plusieurs biomes existants (Plaine de Lansam, Marais d'Ombrane, Cratère volcanique, Terres gelées).
+
+-- Cases spéciales de terrain avec bonus ou malus : génère des dalles runiques sur certaines rangées qui augmentent de 20 % les dégâts des projectiles qui passent au-dessus.
+
+-- Flaques de boue ralentissantes : intègre des zones naturelles sur le sol de terrain.js qui ralentissent de 30 % tous les ennemis qui les traversent.
+
+-- Météo dynamique (Pluie, Orage, Brouillard épais) : ajoute des effets météorologiques animés qui influencent le gameplay (ex. : la pluie réduit la durée de brûlure mais augmente les dégâts électriques).
+
+-- Obstacles destructibles sur le terrain : fais apparaître des rochers ou souches d'arbres que le joueur peut détruire pour dégager la ligne de tir ou trouver des minerais.
+
+Torches animées sur les créneaux du château : ajoute de vraies flammes vacillantes et des braises sur le rempart droit pendant toute la partie (comme dans le menu d'intro).
+
+Animation vivante de l'antre des monstres à gauche : fais cligner et luire les yeux rouges à chaque fois qu'un ennemi sort de l'ombre.
+
+Brume interactive dispersée par les tirs et explosions : les projectiles et explosions dissipent les volutes sur leur passage.
+
+-- Fissures de lave volcaniques : ajoute sur certaines cartes des crevasses qui crachent périodiquement des flammes verticales blessant les monstres qui passent dessus. 
+
+-- Événement aléatoire « Pluie de météorites » : déclenche rarement une chute d'étoiles sur le champ de bataille qui blesse les ennemis et laisse des minerais d'acier au sol.
+
+-- Événement « Pleine lune rouge » : teinte l'écran d'une lueur écarlate pendant une vague nocturne où les loups-garous sont plus nombreux mais rapportent double récompense.
+
+Bannières et étendards flottants sur le rempart : anime les drapeaux de Lansam sur le château droit en fonction de la direction et de la force du vent.
+
+Traces de brûlures et cratères persistants : dessine temporairement des marques sombres sur le sol après les explosions de bombardier ou le passage du lance-flammes.
+
+-- Geysers naturels repoussants : génère un ou deux points d'eau souterraine qui jaillissent toutes les 12 secondes et ralentissent brièvement les ennemis.
+
+Cratères de minerais riches : entoure les gisements de diamant d'une texture rocheuse spécifique dans terrain.js pour renforcer leur intégration visuelle.
+
+-- Douves devant le château : ajoute un fossé d'eau ou de pieux juste devant le mur à droite qui ralentit légèrement les ennemis avant leur impact final.
+
+Ombres portées dynamiques sous chaque entité : dessine une ombre ovale semi-transparente sous chaque ennemi, projectile et minerai pour ancrer les sprites dans le décor.
+
+Effets d'ambiance sonore environnementale : joue un fond sonore discret de vent, de craquements de torches et de grondements lointains venus d'Ombrane.
+
+-- Défilement parallaxe subtil en arrière-plan : ajoute une couche lointaine de ciel et de montagnes d'Ombrane au-dessus du mur pour donner davantage de profondeur à la scène.
+
+Bouton d'accélération du temps (Vitesse x1, x2, x3) : ajoute un bouton dans ui.js permettant d'accélérer le déroulement des vagues faciles ou l'attente de minerais.
+
+Vraie mise en pause du jeu via Échap ou le menu : gèle réellement le déplacement des ennemis, projectiles et chronos lorsque menu.ouvert ou aide.ouvert est actif.
+
+Musique de combat dynamique en jeu : enchaîne après sonIntro.mp3 avec un thème musical calme pendant les pauses et une piste rythmée pendant les vagues.
+
+Mixeur sonore avec bouton Muet rapide : ajoute une petite icône haut-parleur en haut de l'écran permettant de couper ou réactiver le son d'un seul clic.
+
+-- Sélecteur de difficulté (Facile, Normal, Cauchemar) : propose trois modes de difficulté sur l'écran d'accueil ajustant vieMurMax, les PV des monstres et les ressources de départ.
+
+-- Mode Bac à sable / Créatif : ajoute un mode libre accessible depuis le menu où le joueur dispose de ressources illimitées et peut invoquer n'importe quel ennemi à la demande. 
+
+-- Mode Défi quotidien (Daily Challenge) : génère chaque jour une configuration fixe (graine de terrain, restrictions de tourelles, modificateurs de vagues) commune à tous les joueurs. 
+
+-- Système de succès (Achievements) déblocables : intègre 25 trophées avec bannières animées (ex. : « Chasseur de momies », « Mineur de diamant », « Muraille inviolée »).
+
+Écran de statistiques détaillées en fin de partie : enrichis l'écran de victoire/défaite dans ui.js avec le bilan complet (monstres tués, tourelles bâties, minerais extraits, dégâts infligés).
+
+Tutoriel interactif guidé à la première partie : affiche de courtes infobulles pas à pas lors de la vague 1 pour expliquer comment tirer, ramasser un minerai et fabriquer une tourelle.
+
+Curseur personnalisé contextuel : remplace le curseur standard par un viseur pendant le tir, une pioche au survol d'un minerai et une clé à molette sur une tourelle.
+
+Journal des gains latéral (Loot Feed) : affiche de discrètes notifications sur le bord gauche à chaque ramassage de minerai (« +1 Acier », « +1 Minerai de diamant »).
+
+Vignettage rouge d'alerte critique : fais pulser un léger halo rouge sur les bords de l'écran lorsque vieMur passe sous 30 % de vieMurMax.
+
+-- Bannière animée d'annonce de vague : affiche un grand bandeau stylisé « VAGUE 5 — L'ASSAUT S'INTENSIFIE » au centre de l'écran au démarrage de chaque salve.
+
+Support du mode plein écran et adaptation responsive : ajuste proprement le canvas de style.css et sketch.js à la taille de la fenêtre du navigateur avec mise à l'échelle fluide.
+
+Personnalisation des touches du clavier (Keybinding) : permets aux joueurs AZERTY et QWERTY de reconfigurer les touches listées dans aide.js.
+
+Chronomètre de speedrun intégré : affiche un timer précis en haut de l'écran pour les joueurs cherchant à terminer les vagues le plus vite possible. 
+
+Mode Photo sans interface : ajoute une touche (ex. : P) permettant de masquer temporairement tout le HUD de ui.js pour admirer le terrain et les combats.
+
+Options d'accessibilité visuelle : propose un mode daltonien modifiant les couleurs des indicateurs vert/rouge de placement et renforçant les contours des ennemis.
+
+-- Indicateur d'état des tourelles sur la bordure droite : affiche de petits voyants colorés indiquant quelles rangées sont protégées par une tourelle et lesquelles sont sans défense.
+
+Aperçu de vagues sur l'écran d'accueil : enrichis le décor du menu avec quelques silhouettes de zombies et chauves-souris marchant au loin vers Lansam.
+
+Support manette (Gamepad API) : permets de déplacer le viseur du canon avec le stick gauche, tirer avec la gâchette et naviguer dans les menus à la manette.
+
+
+50 choses à changer / enlever dans ton jeu :
+
+
+Changer la brûlure infinie de la Tourelle lance-flammes (type 8) : une fois un ennemi ajouté à this.tabBrules, il continue de brûler (enflamme = true) et de perdre des PV indéfiniment même hors de portée ; ajoute un timer d'extinction (ex. : 3 secondes).
+
+Corriger la position hors écran des onglets du magasin (magasin.js) : les boutons « Tourelles » et « Ressources » sont dessinés à y = 1800 + this.scrollX, ce qui oblige à scroller tout en bas pour changer d'onglet au lieu de les fixer en haut du panneau.
+
+Corriger l'inversion logique de this.tuee dans ennemi.js : this.tuee est initialisé à false et reste à false quand l'ennemi atteint le mur droit, ce qui rend la condition if (v.tabEnnemi[i].tuee == false) contre-intuitive à maintenir.
+
+Empêcher le clic sur un minerai à travers les fenêtres ouvertes : dans mouseClicked() de sketch.js, la vérification de ramassage d'un minerai s'exécute avant de vérifier si menu.ouvert, aide.ouvert ou mTourelles.ouvert est actif.
+
+Corriger la variable de boucle globale i sans let dans sketch.js : dans mouseClicked(), les boucles for (i = mineraiGestion.minerais.length - 1...) et for (i = 0; i < mTourelles.tabNoms.length...) oublient let, polluant la portée globale.
+
+Synchroniser tirerMinerai() avec rareteMinerais dans minerai.js : tirerMinerai() utilise des seuils codés en dur (chance < 20 et chance < 32) au lieu de lire dynamiquement le tableau rareteMinerais défini dans sketch.js.
+
+-- Enlever l'impossibilité de tirer manuellement pendant la pause : laisser le joueur tester son canon à blanc pendant v.pause == true rend l'attente plus interactive.
+
+-- Changer l'équilibrage du canon manuel du joueur : avec 10 dégâts toutes les 0,5 seconde, le canon devient vite négligeable face aux momies à 300 PV ; ajoute une montée en puissance ou un bonus de visée précise.
+
+Changer la distribution aléatoire pure des ennemis dans vagues.js : toutes les momies d'une vague peuvent apparaître d'un coup sur la même ligne par pur hasard ; lisse la répartition entre les 8 rangées.
+
+-- Enlever la double confirmation peu intuitive de suppression de tourelle : remplace le bouton minuscule « Supprimer » / « Confirmer » au survol par un vrai panneau d'inspection au clic sur la tourelle.
+
+
+Nettoyage du code mort et refactoring architectural : 
+
+
+Enlever les variables globales inutilisées dans sketch.js : nettoie chrono1 à chrono6, tempsApparitionEnnemi, opacite, rocherX, rocherY, imgMinerai, backgroundimg et la fonction vide chargerPolices().
+
+Enlever le code mort dans ennemi.js, tourelles.js, minerai.js et ui.js : supprime Ennemi.touche(), Tourelle.verifierTouche(), Tourelle.rotation, Tourelle.cooldown2, Tourelle.nbTir, UI.iconeBouclier(), UI.debut, UI.introOpa, Vagues.count, Vagues.tabEnnemiViv et les tableaux inutilisés de Minerai.
+
+Centraliser toutes les constantes d'équilibrage dans un objet CONFIG : regroupe les stats des tourelles, ennemis, prix et minerais dans un fichier de configuration unique plutôt que de les éparpiller entre sketch.js, tourelles.js et ennemi.js. 
+
+Uniformiser la casse des noms d'assets : renomme loupGarou.png et sonIntro.mp3 en minuscules (loupgarou.png, sonintro.mp3) pour éviter tout bug sur les serveurs sensibles à la casse. 
+
+Changer l'appel direct à verifierClicFormePrecise() à chaque frame dans minerai.js : img.get(imgX, imgY) lit les pixels du canvas à chaque frame au survol ; optimise la détection par distance radiale avant de tester l'alpha. 
+
+
+Interface utilisateur, ergonomie et performances :
+
+Changer la disposition confuse des panneaux latéraux (menu.js et magasin.js) : les deux panneaux s'ouvrent à droite avec des largeurs différentes (300 px vs 250 px) et des boutons « X » placés à des coordonnées incohérentes.
+
+Changer le positionnement centré du canvas dans style.css : ajoute display: flex; justify-content: center; align-items: center; min-height: 100vh; background: #0b0c14; dans style.css pour que le jeu ne soit pas collé en haut à gauche sur grand écran.
+
+Empêcher le défilement de la page web avec la barre d'espace : ajoute e.preventDefault() sur la touche Espace dans sketch.js pour éviter que le navigateur ne fasse défiler la fenêtre lors d'un tir. 
+
+
+
+
+
+
+
+Changer l'absence de retour visuel et sonore lors d'un achat impossible : dans magasin.js, secoue légèrement le bouton « Fabriquer » ou affiche « Minerais insuffisants » quand le joueur clique sur une tourelle trop chère.
+
+Enlever l'obligation d'attendre tout le chargement avant de pouvoir passer l'intro : affiche le bouton « Passer » dès que les assets ESSENTIELS sont chargés.
+
+Changer le figement brutal noLoop() sur l'écran de fin (ui.js) : noLoop() empêche tout survol animé du bouton « Recommencer » ; garde la boucle active en bloquant simplement la mise à jour du gameplay.
+
+Enlever la couleur noire peu lisible des infobulles sur le terrain : les textes noirs au survol des ennemis (ennemi.js) et des tourelles (tourelles.js) manquent de contraste sur le sol sombre ; ajouter un rectangle semi-transparent.
+
+Enlever les gros blocs de code commentés : nettoie les anciens morceaux commentés dans ui.js (compteur de pièces alternatif, texte « Contrôles » en bas) et sketch.js.
+
+Changer le nommage trompeur des variables de scroll dans magasin.js : renomme scrollX, offsetX, getLargeurTotaleMax() et getLargeurDisponible() en scrollY, offsetY, getHauteurTotaleMax() et getHauteurDisponible(). 

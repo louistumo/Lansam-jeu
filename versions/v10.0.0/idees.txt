@@ -1,0 +1,24 @@
+Jeu de type tower defense
+cycle jour nuit
+magasin d'achat de tourelles
+joueur tourelle
+légère brume + brume de dégradé au niveau de la grotte des monstres
+grotte des monstres contre le château LANSAM
+chauve souris > loup garou > zombie > mommie
+défendre le chateau LANSAM contre les monstres en tirant avec sa tourelle et en achetant des tourelles avec différentes fonctions
+tourelle normale > tourelle rotative > tourelle laser > tourelle bombardier > tourelle minigun > tourelle sniper > générateur de pièges
+les points de vie de la forteresse sont des habitants
+500 habitants pour la forteresse
+plusieurs vagues
+différents points de vie et différentes vitesses et différents dégats et différentes pièces données par type de monstre
+pièces données par kill de monstre utilisées pour acheter des tourelles
+environnement gothique, halloween, horreur
+plusieurs voies d'apparition des monstres et de plaçage des tourelles
+nombre de chaque type de monstre par vague
+petite tombe R.I.P. qui apparait lorsque le monstre est mort
+apparition aléatoire
+
+
+HISTOIRE :
+Le sombre royaume d'Ombrane décide d'attaquer le royaume de LANSAM pour transformer tous ses habitants en monstres et agrandir leurs rangs.
+Le rôle du joueur est de l'en défendre en tuant les monstres avec sa tourelle et avec des tourelles qu'il achète et place.

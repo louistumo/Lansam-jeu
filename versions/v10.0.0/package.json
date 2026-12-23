@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@soundtouchjs/audio-worklet": "2.1.1"
+  },
+  "name": "code-(pour-louis-et-batniplayer)",
+  "version": "1.0.0",
+  "description": "",
+  "main": "aide.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
