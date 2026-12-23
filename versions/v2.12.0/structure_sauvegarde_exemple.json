@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "versionFormat": "2.0.0",
+    "versionJeu": "1.0.0",
+    "horodatage": {
+      "creation": "2026-12-04T12:30:00.000Z",
+      "derniereSauvegarde": "2026-12-04T12:45:12.000Z"
+    },
+    "statistiquesFichier": {
+      "nombreSauvegardes": 3
+    }
+  },
+  "progression": {
+    "vagues": {
+      "numeroVagueActuelle": 12,
+      "vagueDepart": 1,
+      "modeVague": 2,
+      "nbVaguesOfficiellesDev": 8,
+      "filePrioritaire": {
+        "vaguesEnAttente": [],
+        "vagueRepriseApresPrioritaires": 0
+      }
+    },
+    "choixFinCampagne": {
+      "popupDejaAffiche": true,
+      "aRepondu": true,
+      "continuerEnVaguesInfinies": true,
+      "modeVagueChoisi": 2,
+      "dateReponse": "2026-12-04T12:31:05.000Z"
+    },
+    "vaguesInfinies": {
+      "etat": {
+        "actif": true,
+        "numeroVagueInfinie": 4,
+        "cycleTypeVague": 4,
+        "nbEnnemisDebloques": 2
+      },
+      "difficulte": {
+        "difficulteTotaleCible": 150,
+        "difficulteCalculee": 150,
+        "difficulteDerniereVagueDev": 146
+      },
+      "compositionVague": {
+        "quantitesParEnnemi": [37, 0, 0, 25],
+        "caracteristiquesCiblees": [22, 12],
+        "indexMonstresSelectionnes": [0, 0, 3, 3],
+        "quantitesParEmplacement": [19, 18, 13, 12]
+      },
+      "compatibilite": {
+        "difficulteReference": 150,
+        "nbVaguesDevLorsSauvegarde": 8,
+        "estVagueInfinie": true,
+        "vagueObsolete": 0,
+        "indexInsertionDev": 0
+      }
+    }
+  }
+}

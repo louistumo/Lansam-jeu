@@ -1,0 +1,8 @@
+TITRE : Lansam
+THEME : Tower defense
+Contrôles : 
+- [Souris Y] / [flèche haut] / [Z] pour bouger vers le haut le joueur
+- [Souris Y] / [flèche bas] / [S] pour bouger vers le bas le joueur
+- [clic droit] / [espace] pour tirer
+- [D] pour ouvrir/fermer le shop
+- [P] pour pause/resume
