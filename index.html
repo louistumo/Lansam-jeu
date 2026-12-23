@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Chargement…</title></head>
+<body><p>Chargement du jeu…</p>
+<script>
+fetch("version.json", { cache: "no-store" })
+  .then(r => { if (!r.ok) throw new Error(); return r.json(); })
+  .then(v => location.replace("versions/" + v.version + "/index.html"))
+  .catch(() => document.body.textContent = "Impossible de charger le jeu. Recharge la page.");
+</script></body></html>
