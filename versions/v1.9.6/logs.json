@@ -1,0 +1,111 @@
+[
+  {
+    "version": "v1.9.6",
+    "date": "23/12/2026",
+    "titre": "Blablvfddfvvfda",
+    "type": "optimisation",
+    "importance": 9,
+    "modifications": [
+      "Celci est un test",
+      "le deuxièmevdfvfdvfdvfdfvd",
+      "estdyeyeyfvdvfd"
+    ]
+  },
+  {
+    "version": "v1.9.0",
+    "date": "23/12/2026",
+    "titre": "Blabla",
+    "type": "refactor",
+    "importance": 7,
+    "modifications": [
+      "Celci est un test",
+      "le deuxième",
+      "estdyeyey"
+    ]
+  },
+  {
+    "version": "v1.4.0",
+    "date": "23/12/2026",
+    "titre": "Nouveau journal et mises à jour automatiques",
+    "type": "fonctionnalite",
+    "importance": 9,
+    "modifications": [
+      "Journal qui s'ouvre et se ferme avec des boutons.",
+      "Recherche, filtres, tri et « tout déplier ».",
+      "Détection automatique des nouvelles versions.",
+      "Canvas blanc en plein écran."
+    ]
+  },
+  {
+    "version": "v1.3.0",
+    "date": "10/06/2026",
+    "titre": "Refonte majeure du moteur",
+    "type": "refactor",
+    "importance": 9,
+    "modifications": [
+      "Nettoyage complet de la structure des classes.",
+      "Optimisation globale des boucles d'affichage."
+    ]
+  },
+  {
+    "version": "v1.2.1",
+    "date": "09/06/2026",
+    "titre": "Correction des fuites mémoire",
+    "type": "bugfix",
+    "importance": 8,
+    "modifications": [
+      "Correction d'un bug critique sur le garbage collector.",
+      "Stabilisation de la cadence d'affichage (framerate)."
+    ]
+  },
+  {
+    "version": "v1.2.0",
+    "date": "08/06/2026",
+    "titre": "Ajout du mode sombre",
+    "type": "fonctionnalite",
+    "importance": 7,
+    "modifications": [
+      "Intégration d'un thème sombre complet.",
+      "Ajout d'un sélecteur de thème dans les options."
+    ]
+  },
+  {
+    "version": "v1.1.5",
+    "date": "07/06/2026",
+    "titre": "Améliorations de l'interface",
+    "type": "maj",
+    "importance": 4,
+    "modifications": [
+      "Mise à jour des icônes de navigation.",
+      "Affinage des polices de caractères."
+    ]
+  },
+  {
+    "version": "v1.1.0",
+    "date": "06/06/2026",
+    "titre": "Optimisation réseau",
+    "type": "optimisation",
+    "importance": 6,
+    "modifications": [
+      "Réduction de la latence des paquets.",
+      "Compression des données envoyées."
+    ]
+  },
+  {
+    "version": "v1.0.0",
+    "date": "05/06/2026",
+    "titre": "Lancement officiel",
+    "type": "autre",
+    "customLabel": "Événement",
+    "customColor": [
+      200,
+      50,
+      150
+    ],
+    "importance": 10,
+    "modifications": [
+      "Sortie publique de la version 1.0.",
+      "Ouverture des serveurs de test."
+    ]
+  }
+]
