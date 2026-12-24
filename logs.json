@@ -1,5 +1,17 @@
 [
   {
+    "version": "v11.0.0",
+    "date": "24/12/2026",
+    "titre": "test",
+    "type": "fonctionnalite",
+    "importance": 5,
+    "modifications": [
+      "cdsscd",
+      "cdscdscds",
+      "sdcsdc"
+    ]
+  },
+  {
     "version": "v10.0.0",
     "date": "23/12/2026",
     "titre": "Rapassage à la vraie version, après le test du système de journaux",
