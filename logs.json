@@ -1,5 +1,17 @@
 [
   {
+    "version": "v12.0.0",
+    "date": "24/12/2026",
+    "titre": "testddd",
+    "type": "fonctionnalite",
+    "importance": 8,
+    "modifications": [
+      "cdsscd",
+      "cdscdscds",
+      "sdcsdcfz"
+    ]
+  },
+  {
     "version": "v11.0.0",
     "date": "24/12/2026",
     "titre": "test",
