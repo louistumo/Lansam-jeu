@@ -1,31 +1,5 @@
 [
   {
-    "version": "v0.0.5",
-    "date": "27/12/2026",
-    "publie": "2026-12-27T18:35:15.344Z",
-    "titre": "Première version",
-    "type": "bugfix",
-    "importance": 8,
-    "modifications": [
-      "Journal des mises à jour et détection des nouvelles versions.",
-      "La taille de la fenêtre et le plein écran sont mémorisés (application installée).",
-      "Pause automatique quand la fenêtre perd le focus (application installée)."
-    ]
-  },
-  {
-    "version": "v0.0.4",
-    "date": "27/12/2026",
-    "publie": "2026-12-27T18:34:54.020Z",
-    "titre": "Première version",
-    "type": "bugfix",
-    "importance": 8,
-    "modifications": [
-      "Journal des mises à jour et détection des nouvelles versions.",
-      "La taille de la fenêtre et le plein écran sont mémorisés (application installée).",
-      "Pause automatique quand la fenêtre perd le focus (application installée)."
-    ]
-  },
-  {
     "version": "v0.0.3",
     "date": "27/12/2026",
     "publie": "2026-12-27T18:06:56.632Z",
