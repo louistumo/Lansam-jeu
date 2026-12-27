@@ -1,0 +1,55 @@
+[
+  {
+    "version": "v0.0.3",
+    "date": "27/12/2026",
+    "publie": "2026-12-27T18:06:56.632Z",
+    "titre": "Test 4",
+    "type": "maj",
+    "importance": 10,
+    "modifications": [
+      "ghn",
+      "tjyyyyyyyy",
+      "jytjytjyjy",
+      "jytjytjytjytjtyjtyjtyjty"
+    ]
+  },
+  {
+    "version": "v0.0.2",
+    "date": "27/12/2026",
+    "publie": "2026-12-27T17:23:08.836Z",
+    "titre": "dsdsfdsf",
+    "type": "optimisation",
+    "importance": 7,
+    "modifications": [
+      "sdgf",
+      "sd",
+      "sgd",
+      "sfdfdsfsdffffffffffffffffffffffffffffffffff"
+    ]
+  },
+  {
+    "version": "v0.0.1",
+    "date": "27/12/2026",
+    "publie": "2026-12-27T16:35:11.305Z",
+    "titre": "ds",
+    "type": "autre",
+    "importance": 10,
+    "modifications": [
+      "ds",
+      "dsssssssssssssss"
+    ]
+  },
+  {
+    "date": "27/12/2026",
+    "type": "autre",
+    "importance": 5,
+    "version": "v0.0.0",
+    "publie": "2026-12-27T16:13:34.293Z",
+    "titre": "Création post-alpha non terminée [TEST #2]",
+    "modifications": [
+      "Création post-alpha non terminée",
+      "Test du système de journaux de mises à jour",
+      "Ceci est un test #2"
+    ]
+  }
+]
