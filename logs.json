@@ -1,31 +1,5 @@
 [
   {
-    "date": "26/12/2026",
-    "type": "bugfix",
-    "importance": 9,
-    "version": "v13.1.7",
-    "titre": "Suppression des ennemis",
-    "modifications": [
-      "- Correction de bugs",
-      "- en introduisant",
-      "-  un nouvau bug",
-      "- suppression des ennemis"
-    ]
-  },
-  {
-    "version": "v12.2.0",
-    "date": "24/12/2026",
-    "titre": "testddddfd",
-    "type": "bugfix",
-    "importance": 9,
-    "modifications": [
-      "cdsscd",
-      "cdscdscds",
-      "sdcsdcfzvd",
-      "dvfvdfvf"
-    ]
-  },
-  {
     "version": "v12.1.0",
     "date": "24/12/2026",
     "titre": "testddddfd",

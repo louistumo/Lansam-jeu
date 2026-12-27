@@ -1,23 +1,5 @@
 # Journal des mises à jour
 
-## v13.1.7 · Suppression des ennemis
-
-*26/12/2026*
-
-- - Correction de bugs
-- - en introduisant
-- -  un nouvau bug
-- - suppression des ennemis
-
-## v12.2.0 · testddddfd
-
-*24/12/2026*
-
-- cdsscd
-- cdscdscds
-- sdcsdcfzvd
-- dvfvdfvf
-
 ## v12.1.0 · testddddfd
 
 *24/12/2026*
