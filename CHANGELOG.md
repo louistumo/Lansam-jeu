@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## v0.0.1 · ds
+
+*27/12/2026*
+
+- ds
+- dsssssssssssssss
+
 ## v0.0.0 · Création post-alpha non terminée [TEST #2]
 
 *27/12/2026*
