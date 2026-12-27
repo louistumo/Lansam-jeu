@@ -1,5 +1,13 @@
 # Journal des mises à jour
 
+## v0.0.5 · Première version
+
+*27/12/2026*
+
+- Journal des mises à jour et détection des nouvelles versions.
+- La taille de la fenêtre et le plein écran sont mémorisés (application installée).
+- Pause automatique quand la fenêtre perd le focus (application installée).
+
 ## v0.0.4 · Première version
 
 *27/12/2026*
