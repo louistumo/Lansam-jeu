@@ -9,12 +9,14 @@
 - jytjytjyjy
 - jytjytjytjytjtyjtyjtyjty
 
-## v0.0.1 · ds
+## v0.0.1 · dscsqqcsqcs
 
 *27/12/2026*
 
 - ds
 - dsssssssssssssss
+- qcssssssssssssssssqc
+- qsccsscqcs
 
 ## v0.0.0 · Création post-alpha non terminée [TEST #2]
 
