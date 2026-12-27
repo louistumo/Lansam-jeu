@@ -1,14 +1,15 @@
 [
   {
-    "version": "v0.0.0",
     "date": "27/12/2026",
-    "publie": "2026-12-27T16:13:34.293Z",
-    "titre": "Création post-alpha non terminée",
     "type": "autre",
     "importance": 5,
+    "version": "v0.0.0",
+    "publie": "2026-12-27T16:13:34.293Z",
+    "titre": "Création post-alpha non terminée [TEST]",
     "modifications": [
       "Création post-alpha non terminée",
-      "Test du système de journaux de mises à jour"
+      "Test du système de journaux de mises à jour",
+      "Ceci est un test"
     ]
   }
 ]
