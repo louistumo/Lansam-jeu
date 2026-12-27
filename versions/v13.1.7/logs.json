@@ -1,10 +1,10 @@
 [
   {
-    "version": "v13.1.7",
     "date": "26/12/2026",
-    "titre": "Suppression des ennemis",
     "type": "bugfix",
     "importance": 9,
+    "version": "v13.1.7",
+    "titre": "Suppression des ennemis",
     "modifications": [
       "- Correction de bugs",
       "- en introduisant",
