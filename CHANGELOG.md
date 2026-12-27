@@ -9,15 +9,6 @@
 - jytjytjyjy
 - jytjytjytjytjtyjtyjtyjty
 
-## v0.0.2 · dsdsfdsf
-
-*27/12/2026*
-
-- sdgf
-- sd
-- sgd
-- sfdfdsfsdffffffffffffffffffffffffffffffffff
-
 ## v0.0.1 · ds
 
 *27/12/2026*
