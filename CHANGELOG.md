@@ -1,2 +1,8 @@
 # Journal des mises à jour
 
+## v0.0.0 · Création post-alpha non terminée
+
+*27/12/2026*
+
+- Création post-alpha non terminée
+- Test du système de journaux de mises à jour
