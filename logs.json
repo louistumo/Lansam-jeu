@@ -1,5 +1,17 @@
 [
   {
+    "version": "v0.0.4",
+    "date": "27/12/2026",
+    "publie": "2026-12-27T18:58:45.586Z",
+    "titre": "gsgdbgdgsdgsdsgd",
+    "type": "bugfix",
+    "importance": 7,
+    "modifications": [
+      "Journal des mises egrgergregerà jour et détection des nouvelles versions.",
+      "La taille de la fenêtrrre et le plein écran sont mémorisés (ergrgerge quanrrgereggeregrd la fenêtre perd le focus (appligergercation installée)."
+    ]
+  },
+  {
     "version": "v0.0.3",
     "date": "27/12/2026",
     "publie": "2026-12-27T18:06:56.632Z",

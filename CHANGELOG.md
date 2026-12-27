@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## v0.0.4 · gsgdbgdgsdgsdsgd
+
+*27/12/2026*
+
+- Journal des mises egrgergregerà jour et détection des nouvelles versions.
+- La taille de la fenêtrrre et le plein écran sont mémorisés (ergrgerge quanrrgereggeregrd la fenêtre perd le focus (appligergercation installée).
+
 ## v0.0.3 · Test 4
 
 *27/12/2026*
