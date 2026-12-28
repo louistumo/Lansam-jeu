@@ -1,5 +1,20 @@
 [
   {
+    "version": "v0.0.5",
+    "date": "28/12/2026",
+    "publie": "2026-12-28T19:20:37.440Z",
+    "titre": "Première version",
+    "type": "fonctionnalite",
+    "importance": 7,
+    "modifications": [
+      "Journal des mises à jour et détection des nouvelles versions.",
+      "La taille de la fenêtre et le plein écran sont mémorisés (application installée).",
+      "Pause automatique quand la fenêtre perd le focus (application installée).",
+      "Modification : chargeur.js",
+      "Modification : maj.js"
+    ]
+  },
+  {
     "version": "v0.0.4",
     "date": "27/12/2026",
     "publie": "2026-12-27T18:58:45.586Z",

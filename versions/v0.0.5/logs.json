@@ -1,0 +1,70 @@
+[
+  {
+    "version": "v0.0.5",
+    "date": "28/12/2026",
+    "publie": "2026-12-28T19:20:37.440Z",
+    "titre": "Première version",
+    "type": "fonctionnalite",
+    "importance": 7,
+    "modifications": [
+      "Journal des mises à jour et détection des nouvelles versions.",
+      "La taille de la fenêtre et le plein écran sont mémorisés (application installée).",
+      "Pause automatique quand la fenêtre perd le focus (application installée).",
+      "Modification : chargeur.js",
+      "Modification : maj.js"
+    ]
+  },
+  {
+    "version": "v0.0.4",
+    "date": "27/12/2026",
+    "publie": "2026-12-27T18:58:45.586Z",
+    "titre": "gsgdbgdgsdgsdsgd",
+    "type": "bugfix",
+    "importance": 7,
+    "modifications": [
+      "Journal des mises egrgergregerà jour et détection des nouvelles versions.",
+      "La taille de la fenêtrrre et le plein écran sont mémorisés (ergrgerge quanrrgereggeregrd la fenêtre perd le focus (appligergercation installée)."
+    ]
+  },
+  {
+    "version": "v0.0.3",
+    "date": "27/12/2026",
+    "publie": "2026-12-27T18:06:56.632Z",
+    "titre": "Test 4",
+    "type": "maj",
+    "importance": 10,
+    "modifications": [
+      "ghn",
+      "tjyyyyyyyy",
+      "jytjytjyjy",
+      "jytjytjytjytjtyjtyjtyjty"
+    ]
+  },
+  {
+    "date": "27/12/2026",
+    "type": "autre",
+    "importance": 10,
+    "version": "v0.0.1",
+    "publie": "2026-12-27T16:35:11.305Z",
+    "titre": "dscsqqcsqcs",
+    "modifications": [
+      "ds",
+      "dsssssssssssssss",
+      "qcssssssssssssssssqc",
+      "qsccsscqcs"
+    ]
+  },
+  {
+    "date": "27/12/2026",
+    "type": "autre",
+    "importance": 5,
+    "version": "v0.0.0",
+    "publie": "2026-12-27T16:13:34.293Z",
+    "titre": "Création post-alpha non terminée [TEST #2]",
+    "modifications": [
+      "Création post-alpha non terminée",
+      "Test du système de journaux de mises à jour",
+      "Ceci est un test #2"
+    ]
+  }
+]

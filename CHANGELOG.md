@@ -1,5 +1,15 @@
 # Journal des mises à jour
 
+## v0.0.5 · Première version
+
+*28/12/2026*
+
+- Journal des mises à jour et détection des nouvelles versions.
+- La taille de la fenêtre et le plein écran sont mémorisés (application installée).
+- Pause automatique quand la fenêtre perd le focus (application installée).
+- Modification : chargeur.js
+- Modification : maj.js
+
 ## v0.0.4 · gsgdbgdgsdgsdsgd
 
 *27/12/2026*
