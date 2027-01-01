@@ -1,5 +1,25 @@
 # Journal des mises à jour
 
+## v0.0.6 · gessssssssssssss
+
+*01/01/2027*
+
+- Journal des mises à jour et détection des nouvelles ggggggggggggg
+- La taille dsdgggggggggggge et le plein écran sont mémorisés (application installée).
+- Pause autosdggggggggon installée).
+- Modification : chargeur.js
+- Modification : maj.js
+- Ajout : ameliorations.js
+- Modification : fonctions.js
+- Modification : hub.js
+- Modification : index.html
+- Modification : intro.js
+- Modification : minerai.js
+- Modification : sauvegarde.js
+- Modification : sketch.js
+- Modification : tourelles.js
+- Modification : ui.js
+
 ## v0.0.5 · Première version
 
 *28/12/2026*
